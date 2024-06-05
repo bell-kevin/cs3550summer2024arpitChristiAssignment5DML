@@ -196,6 +196,19 @@ Full Marks
 No Marks
 / 5 pts
 
+
+you can restore your database backup in SQL Server Management Studio (SSMS) by following these steps:
+
+Open SQL Server Management Studio (SSMS) and connect to your server.
+In the Object Explorer panel, right-click on Databases and select Restore Database…
+In the Restore Database dialog box, under the Source section, select Device and click the Browse button.
+In the Select backup devices dialog box, click Add to specify the location of your backup file (.bak).
+After adding the backup file, click OK to close the dialog box.
+Back in the Restore Database dialog box, under the Destination section, specify the Database name.
+In the Select a page panel on the left, click on Options. Under Restore options, check the Overwrite the existing database (WITH REPLACE) option if you want to overwrite the existing database.
+Finally, click OK to start the restore process.
+Please make sure you have the necessary permissions to restore databases in SSMS.
+
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
 
